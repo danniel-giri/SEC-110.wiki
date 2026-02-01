@@ -1,2 +1,2 @@
 Linter: A linter is like a spell check for your code. It makes sure it is efficient and simple.
-Syntax highlighting: Syntax Highlighting shows different parts of your code and makes it easier to see what each part does.
+Syntax highlighting: Syntax Highlighting shows different parts of your code by using colors to differentiate.
